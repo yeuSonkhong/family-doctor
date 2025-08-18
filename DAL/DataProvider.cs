@@ -12,7 +12,7 @@ namespace DAL
     {
         public static SqlConnection OpenConnection()
         {
-            string strConnection = @"server=SOWN_HEUNG-MIN\SQLEXPRESS01;database=FAMILY_DOCTOR;Integrated Security=True;";
+            string strConnection = @"server=Cucubian;database=FAMILY_DOCTOR;Integrated Security=True;";
 
             //string strConnection = @"server=(LocalDB)\MSSQLLocalDB;"
             //    + "database=FAMILY_DOCTOR;Integrated Security=True;"

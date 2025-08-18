@@ -13,7 +13,7 @@ CREATE TABLE DOCTOR (
 	doc_fullname nvarchar(50) not null,
 	doc_gender bit not null,
 	doc_dob date not null ,
-	doc_title nvarchar(30),
+	doc_title nvarchar(30), 
 	doc_address nvarchar(100) not null,
 	doc_phone char(10) not null,
 	doc_role int not null
